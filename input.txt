@@ -1,0 +1,3 @@
+Hello, this is a sample file.
+I enjoy coding and i believe i can be a great programmer.
+Cheers and have a lovely day ahead!
